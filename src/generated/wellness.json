@@ -1756,6 +1756,864 @@
         ]
       },
       "link": "https://app.notion.com/p/Apple-Slices-Peanut-Butter-Flax-359b647699e881478221ee11846d012f"
+    },
+    {
+      "name": "Turkey Keema over Rice",
+      "detail": "Per portion: ~40 g protein · ~55 g carb with rice · ~12 g fat",
+      "tags": [
+        "Spicy",
+        "Savory",
+        "Earthy",
+        "Iron",
+        "Zinc",
+        "Vitamin B12"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Spicy",
+          "Savory",
+          "Earthy"
+        ],
+        "Key Micronutrients": [
+          "Iron",
+          "Zinc",
+          "Vitamin B12",
+          "Lycopene",
+          "Vitamin A"
+        ],
+        "Category": [
+          "Lunch"
+        ],
+        "Cuisine Tags": [
+          "Indian"
+        ]
+      },
+      "link": "https://app.notion.com/p/3d0b647699e88115bd34df872c13e30a"
+    },
+    {
+      "name": "Chicken Tikka Rice Bowls",
+      "detail": "Per portion: ~42 g protein · ~55 g carb · ~14 g fat",
+      "tags": [
+        "Spicy",
+        "Smoky",
+        "Tangy",
+        "Vitamin B12",
+        "Zinc",
+        "Vitamin C"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Spicy",
+          "Smoky",
+          "Tangy"
+        ],
+        "Key Micronutrients": [
+          "Vitamin B12",
+          "Zinc",
+          "Vitamin C",
+          "Probiotics"
+        ],
+        "Category": [
+          "Lunch"
+        ],
+        "Cuisine Tags": [
+          "Indian"
+        ]
+      },
+      "link": "https://app.notion.com/p/3d0b647699e881179ea6dd3c2a2f5fb5"
+    },
+    {
+      "name": "Masoor Dal + Seared Tofu over Rice",
+      "detail": "Per portion: ~34 g protein (lentils + tofu) · ~60 g carb with rice · ~12 g fat",
+      "tags": [
+        "Earthy",
+        "Spicy",
+        "Savory",
+        "Iron",
+        "Folate",
+        "Fiber"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Earthy",
+          "Spicy",
+          "Savory"
+        ],
+        "Key Micronutrients": [
+          "Iron",
+          "Folate",
+          "Fiber",
+          "Magnesium",
+          "Vitamin C"
+        ],
+        "Category": [
+          "Dinner"
+        ],
+        "Cuisine Tags": [
+          "Indian"
+        ]
+      },
+      "link": "https://app.notion.com/p/3d0b647699e88124b459fa64d92be92d"
+    },
+    {
+      "name": "Baked Salmon + Sweet Potato + Broccoli",
+      "detail": "Per portion: ~38 g protein · ~45 g carb (sweet potato) · ~18 g fat (mostly EPA/DHA)",
+      "tags": [
+        "Savory",
+        "Bright",
+        "Smoky",
+        "Omega-3",
+        "Vitamin D",
+        "Vitamin B12"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Savory",
+          "Bright",
+          "Smoky"
+        ],
+        "Key Micronutrients": [
+          "Omega-3",
+          "Vitamin D",
+          "Vitamin B12",
+          "Selenium",
+          "Potassium",
+          "Vitamin A"
+        ],
+        "Category": [
+          "Dinner"
+        ],
+        "Cuisine Tags": [
+          "American",
+          "Mediterranean"
+        ]
+      },
+      "link": "https://app.notion.com/p/3d0b647699e881538b04e26fa903dac6"
+    },
+    {
+      "name": "Greek-Yogurt Overnight Oats + Berries (no-cook)",
+      "detail": "Per jar: ~29 g protein · ~50 g carb · ~10 g fat",
+      "tags": [
+        "Sweet",
+        "Creamy",
+        "Nutty",
+        "Calcium",
+        "Probiotics",
+        "Magnesium"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Sweet",
+          "Creamy",
+          "Nutty"
+        ],
+        "Key Micronutrients": [
+          "Calcium",
+          "Probiotics",
+          "Magnesium",
+          "Fiber",
+          "Antioxidants"
+        ],
+        "Category": [
+          "Breakfast"
+        ],
+        "Cuisine Tags": [
+          "American"
+        ]
+      },
+      "link": "https://app.notion.com/p/3d0b647699e88153abb4c243f56bdb43"
+    },
+    {
+      "name": "Masala Egg & Cottage-Cheese Muffins",
+      "detail": "Per portion (3 muffins): ~28 g protein · ~4 g carb · ~16 g fat",
+      "tags": [
+        "Savory",
+        "Spicy",
+        "Vitamin B12",
+        "Folate",
+        "Iron",
+        "Calcium"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Savory",
+          "Spicy"
+        ],
+        "Key Micronutrients": [
+          "Vitamin B12",
+          "Folate",
+          "Iron",
+          "Calcium"
+        ],
+        "Category": [
+          "Breakfast"
+        ],
+        "Cuisine Tags": [
+          "Indian",
+          "American"
+        ]
+      },
+      "link": "https://app.notion.com/p/3d0b647699e881af9699f2d46fd63224"
+    },
+    {
+      "name": "Tomato-Braised Eggs with Whipped Cottage Cheese",
+      "detail": "Per portion: ~45.5 g protein · ~14 g carb · ~20 g fat · high in lycopene and calcium",
+      "tags": [
+        "Savory",
+        "Creamy",
+        "Smoky",
+        "Lycopene",
+        "Calcium",
+        "Vitamin B12"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Savory",
+          "Creamy",
+          "Smoky"
+        ],
+        "Key Micronutrients": [
+          "Lycopene",
+          "Calcium",
+          "Vitamin B12",
+          "Iron",
+          "Vitamin A"
+        ],
+        "Category": [
+          "Breakfast"
+        ],
+        "Cuisine Tags": [
+          "Mediterranean",
+          "Middle Eastern"
+        ]
+      },
+      "link": "https://app.notion.com/p/3dfb647699e88144a9b5c97763fd7242"
+    },
+    {
+      "name": "Lemon-Dill Salmon + Roasted Asparagus, Tomatoes & Jasmine Rice",
+      "detail": "Per portion: ~43.0 g protein · ~48 g carb · ~22 g fat, most of it the salmon's own omega-3",
+      "tags": [
+        "Bright",
+        "Herby",
+        "Savory",
+        "Omega-3",
+        "Vitamin D",
+        "Vitamin B12"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Bright",
+          "Herby",
+          "Savory"
+        ],
+        "Key Micronutrients": [
+          "Omega-3",
+          "Vitamin D",
+          "Vitamin B12",
+          "Selenium",
+          "Potassium"
+        ],
+        "Category": [
+          "Dinner"
+        ],
+        "Cuisine Tags": [
+          "Mediterranean",
+          "European"
+        ]
+      },
+      "link": "https://app.notion.com/p/3dfb647699e8816dae6be703d4e23ea3"
+    },
+    {
+      "name": "Harissa-Lemon Chicken Thighs + Roasted Cauliflower + Farro",
+      "detail": "Per portion: ~50.4 g protein · ~35 g carb · ~22 g fat",
+      "tags": [
+        "Spicy",
+        "Smoky",
+        "Bright",
+        "Zinc",
+        "B Vitamins",
+        "Vitamin C"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Spicy",
+          "Smoky",
+          "Bright"
+        ],
+        "Key Micronutrients": [
+          "Zinc",
+          "B Vitamins",
+          "Vitamin C",
+          "Selenium",
+          "Fiber"
+        ],
+        "Category": [
+          "Lunch"
+        ],
+        "Cuisine Tags": [
+          "North African",
+          "Mediterranean"
+        ]
+      },
+      "link": "https://app.notion.com/p/3dfb647699e881dcab72df757d0d7b33"
+    },
+    {
+      "name": "Garlic-Parmesan Baked Cod + Herbed Potatoes & Zucchini",
+      "detail": "Per portion: ~45.4 g protein · ~30 g carb · ~16 g fat",
+      "tags": [
+        "Savory",
+        "Herby",
+        "Umami",
+        "Selenium",
+        "Vitamin B12",
+        "Iodine"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Savory",
+          "Herby",
+          "Umami"
+        ],
+        "Key Micronutrients": [
+          "Selenium",
+          "Vitamin B12",
+          "Iodine",
+          "Potassium",
+          "Phosphorus"
+        ],
+        "Category": [
+          "Dinner"
+        ],
+        "Cuisine Tags": [
+          "Mediterranean",
+          "European"
+        ]
+      },
+      "link": "https://app.notion.com/p/3dfb647699e88115aadaeebf15947c59"
+    },
+    {
+      "name": "Mediterranean Tuna & Pearl Couscous Salad",
+      "detail": "Per portion: ~43.2 g protein · ~48 g carb · ~20 g fat",
+      "tags": [
+        "Bright",
+        "Tangy",
+        "Savory",
+        "Selenium",
+        "Vitamin B12",
+        "Calcium"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Bright",
+          "Tangy",
+          "Savory"
+        ],
+        "Key Micronutrients": [
+          "Selenium",
+          "Vitamin B12",
+          "Calcium",
+          "Vitamin C",
+          "Potassium"
+        ],
+        "Category": [
+          "Lunch"
+        ],
+        "Cuisine Tags": [
+          "Mediterranean"
+        ]
+      },
+      "link": "https://app.notion.com/p/3dfb647699e8812ebc28f532b95655fa"
+    },
+    {
+      "name": "Protein Baked Oats with Berries",
+      "detail": "Per portion: ~41.4 g protein · ~32 g carb · ~6 g fat · no added oil",
+      "tags": [
+        "Sweet",
+        "Creamy",
+        "Calcium",
+        "Fiber",
+        "Magnesium",
+        "Antioxidants"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Sweet",
+          "Creamy"
+        ],
+        "Key Micronutrients": [
+          "Calcium",
+          "Fiber",
+          "Magnesium",
+          "Antioxidants",
+          "Phosphorus"
+        ],
+        "Category": [
+          "Breakfast"
+        ],
+        "Cuisine Tags": [
+          "American"
+        ]
+      },
+      "link": "https://app.notion.com/p/3dfb647699e881b8949ddf840911d7c7"
+    },
+    {
+      "name": "Harissa–Honey Salmon Sheet Pan + Broccoli & Baby Potatoes",
+      "detail": "Per portion: 41.7 g protein",
+      "tags": [
+        "Spicy",
+        "Smoky",
+        "Sweet",
+        "Omega-3",
+        "Vitamin D",
+        "Vitamin B12"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Spicy",
+          "Smoky",
+          "Sweet"
+        ],
+        "Key Micronutrients": [
+          "Omega-3",
+          "Vitamin D",
+          "Vitamin B12",
+          "Potassium",
+          "Selenium"
+        ],
+        "Category": [
+          "Dinner"
+        ],
+        "Cuisine Tags": [
+          "North African"
+        ]
+      },
+      "link": "https://app.notion.com/p/3e5b647699e8812ab248c897eb97ae18"
+    },
+    {
+      "name": "Gochujang Chicken & Jasmine Rice Bowls with Cucumber Salad",
+      "detail": "Per portion: 48.2 g protein",
+      "tags": [
+        "Spicy",
+        "Umami",
+        "Tangy",
+        "Iron",
+        "Zinc",
+        "B Vitamins"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Spicy",
+          "Umami",
+          "Tangy"
+        ],
+        "Key Micronutrients": [
+          "Iron",
+          "Zinc",
+          "B Vitamins",
+          "Selenium"
+        ],
+        "Category": [
+          "Lunch"
+        ],
+        "Cuisine Tags": [
+          "Korean"
+        ]
+      },
+      "link": "https://app.notion.com/p/3e5b647699e881439773c56588714a44"
+    },
+    {
+      "name": "Lemon–Butter Garlic Shrimp + Zucchini, Tomatoes & Jasmine Rice",
+      "detail": "Per portion: 49.4 g protein",
+      "tags": [
+        "Bright",
+        "Savory",
+        "Tangy",
+        "Selenium",
+        "Iodine",
+        "Vitamin B12"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Bright",
+          "Savory",
+          "Tangy"
+        ],
+        "Key Micronutrients": [
+          "Selenium",
+          "Iodine",
+          "Vitamin B12",
+          "Phosphorus",
+          "Vitamin C"
+        ],
+        "Category": [
+          "Dinner"
+        ],
+        "Cuisine Tags": [
+          "Mediterranean"
+        ]
+      },
+      "link": "https://app.notion.com/p/3e5b647699e8817a898bec4af3b7fa6b"
+    },
+    {
+      "name": "Skyr–Whey Berry Bowl with Walnuts & Chia (no-cook)",
+      "detail": "Per portion: 42.4 g protein",
+      "tags": [
+        "Creamy",
+        "Sweet",
+        "Tangy",
+        "Calcium",
+        "Probiotics",
+        "Antioxidants"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Creamy",
+          "Sweet",
+          "Tangy"
+        ],
+        "Key Micronutrients": [
+          "Calcium",
+          "Probiotics",
+          "Antioxidants",
+          "Magnesium",
+          "Omega-3"
+        ],
+        "Category": [
+          "Breakfast"
+        ],
+        "Cuisine Tags": [
+          "European"
+        ]
+      },
+      "link": "https://app.notion.com/p/3e5b647699e881c2a504cb250fdb9735"
+    },
+    {
+      "name": "Spinach, Feta & Sun-Dried Tomato Skillet Frittata",
+      "detail": "Per portion: 40.7 g protein",
+      "tags": [
+        "Savory",
+        "Tangy",
+        "Herby",
+        "Vitamin B12",
+        "Calcium",
+        "Vitamin K"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Savory",
+          "Tangy",
+          "Herby"
+        ],
+        "Key Micronutrients": [
+          "Vitamin B12",
+          "Calcium",
+          "Vitamin K",
+          "Folate",
+          "Selenium"
+        ],
+        "Category": [
+          "Breakfast"
+        ],
+        "Cuisine Tags": [
+          "Mediterranean"
+        ]
+      },
+      "link": "https://app.notion.com/p/3e5b647699e881e1a579c2ca2c7ac2e2"
+    },
+    {
+      "name": "Smoky Turkey Meatballs + Farro & Roasted Cauliflower",
+      "detail": "Per portion: 46.4 g protein",
+      "tags": [
+        "Smoky",
+        "Savory",
+        "Herby",
+        "Iron",
+        "Zinc",
+        "B Vitamins"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Smoky",
+          "Savory",
+          "Herby"
+        ],
+        "Key Micronutrients": [
+          "Iron",
+          "Zinc",
+          "B Vitamins",
+          "Fiber",
+          "Vitamin C"
+        ],
+        "Category": [
+          "Lunch"
+        ],
+        "Cuisine Tags": [
+          "Mediterranean"
+        ]
+      },
+      "link": "https://app.notion.com/p/3e5b647699e881f8b550ec27e262c952"
+    },
+    {
+      "name": "Sardine Puttanesca with Curry-Leaf Tadka over Pasta",
+      "detail": "Per portion: 44.9 g protein",
+      "tags": [
+        "Savory",
+        "Umami",
+        "Spicy",
+        "Bright",
+        "Omega-3",
+        "Vitamin D"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Savory",
+          "Umami",
+          "Spicy",
+          "Bright"
+        ],
+        "Key Micronutrients": [
+          "Omega-3",
+          "Vitamin D",
+          "Calcium",
+          "Vitamin B12",
+          "Iron",
+          "Selenium",
+          "Lycopene"
+        ],
+        "Category": [
+          "Lunch"
+        ],
+        "Cuisine Tags": [
+          "Mediterranean",
+          "Indian",
+          "Asian-Fusion"
+        ]
+      },
+      "link": "https://app.notion.com/p/3ecb647699e8810195a2e288b4d5130b"
+    },
+    {
+      "name": "Paneer–Spinach Bhurji with Whipped Cottage Cheese",
+      "detail": "Per portion: 43.6 g protein",
+      "tags": [
+        "Savory",
+        "Spicy",
+        "Creamy",
+        "Bright",
+        "Calcium",
+        "Iron"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Savory",
+          "Spicy",
+          "Creamy",
+          "Bright"
+        ],
+        "Key Micronutrients": [
+          "Calcium",
+          "Iron",
+          "Folate",
+          "Vitamin C",
+          "Vitamin B12",
+          "Phosphorus"
+        ],
+        "Category": [
+          "Breakfast"
+        ],
+        "Cuisine Tags": [
+          "Indian",
+          "American"
+        ]
+      },
+      "link": "https://app.notion.com/p/3ecb647699e88117b865e271c2970067"
+    },
+    {
+      "name": "Chipotle–Lime Crispy Tofu with Charred Cabbage, Corn & Jasmine Rice",
+      "detail": "Per portion: 45.9 g protein",
+      "tags": [
+        "Smoky",
+        "Spicy",
+        "Bright",
+        "Savory",
+        "Iron",
+        "Calcium"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Smoky",
+          "Spicy",
+          "Bright",
+          "Savory"
+        ],
+        "Key Micronutrients": [
+          "Iron",
+          "Calcium",
+          "Magnesium",
+          "Folate",
+          "Vitamin C",
+          "Potassium",
+          "Manganese"
+        ],
+        "Category": [
+          "Dinner"
+        ],
+        "Cuisine Tags": [
+          "Mexican",
+          "Asian-Fusion"
+        ]
+      },
+      "link": "https://app.notion.com/p/3ecb647699e88197b9a4d4cea91a6a82"
+    },
+    {
+      "name": "Savoury Umami Oats (high-protein)",
+      "detail": "Protein 48 g | Carbs ~48 g | Fat ~19 g | ~560 kcal per portion",
+      "tags": [
+        "Umami",
+        "Savory",
+        "Nutty",
+        "Iron",
+        "Magnesium",
+        "Zinc"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Umami",
+          "Savory",
+          "Nutty"
+        ],
+        "Key Micronutrients": [
+          "Iron",
+          "Magnesium",
+          "Zinc",
+          "Folate",
+          "Calcium",
+          "B Vitamins"
+        ],
+        "Category": [
+          "Breakfast"
+        ],
+        "Cuisine Tags": [
+          "Japanese",
+          "European"
+        ]
+      },
+      "link": "https://app.notion.com/p/3fab647699e881a4aa42f00867323c1a"
+    },
+    {
+      "name": "Chettinad Sheet-Pan Salmon + Jasmine Rice & Green Cabbage",
+      "detail": "Protein 41.9 g | Carbs ~55 g | Fat ~20 g | ~580 kcal per portion",
+      "tags": [
+        "Spicy",
+        "Savory",
+        "Earthy",
+        "Bright",
+        "Omega-3",
+        "Vitamin D"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Spicy",
+          "Savory",
+          "Earthy",
+          "Bright"
+        ],
+        "Key Micronutrients": [
+          "Omega-3",
+          "Vitamin D",
+          "B12",
+          "Selenium",
+          "Folate",
+          "Potassium",
+          "Vitamin C"
+        ],
+        "Category": [
+          "Dinner"
+        ],
+        "Cuisine Tags": [
+          "Indian",
+          "American"
+        ]
+      },
+      "link": "https://app.notion.com/p/3fab647699e881199fe9c6d79ee7ae35"
+    },
+    {
+      "name": "Chimichurri Turkey Patties + Farro & Roasted Brussels",
+      "detail": "Protein 47.8 g | Carbs ~52 g | Fat ~22 g | ~600 kcal per portion",
+      "tags": [
+        "Herby",
+        "Tangy",
+        "Savory",
+        "Iron",
+        "Zinc",
+        "Folate"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Herby",
+          "Tangy",
+          "Savory"
+        ],
+        "Key Micronutrients": [
+          "Iron",
+          "Zinc",
+          "Folate",
+          "Vitamin C",
+          "Vitamin K",
+          "Potassium"
+        ],
+        "Category": [
+          "Lunch"
+        ],
+        "Cuisine Tags": [
+          "American",
+          "European"
+        ]
+      },
+      "link": "https://app.notion.com/p/3fab647699e8812891a1e8a403269ac0"
+    },
+    {
+      "name": "Mango–Lime Skyr & Whey Bowl with Pepitas (no-cook)",
+      "detail": "Protein 44.9 g | Carbs ~42 g | Fat ~17 g | ~500 kcal per portion",
+      "tags": [
+        "Sweet",
+        "Bright",
+        "Creamy",
+        "Spicy",
+        "Calcium",
+        "Magnesium"
+      ],
+      "facets": {
+        "Flavor Profile": [
+          "Sweet",
+          "Bright",
+          "Creamy",
+          "Spicy"
+        ],
+        "Key Micronutrients": [
+          "Calcium",
+          "Magnesium",
+          "Zinc",
+          "Iron",
+          "Vitamin C",
+          "Potassium",
+          "B12"
+        ],
+        "Category": [
+          "Breakfast"
+        ],
+        "Cuisine Tags": [
+          "Mexican",
+          "European"
+        ]
+      },
+      "link": "https://app.notion.com/p/3fab647699e8817a8c71e986ab9cf60d"
+    },
+    {
+      "name": "Lemon–Oregano–Parmesan Chicken with Charred Cabbage & Carrots",
+      "detail": "",
+      "tags": [],
+      "facets": {},
+      "link": "https://app.notion.com/p/401b647699e881b2bea5ec4245831740"
     }
   ],
   "workouts": [],

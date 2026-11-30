@@ -587,6 +587,20 @@ export function RangersPage({ dark }) {
 // ── Wellness ─────────────────────────────────────────────────────────────────
 const FACET_ORDER = ["Category", "Cuisine Tags", "Flavor Profile", "Key Micronutrients"];
 
+// Recipe thumbnails: src/assets/recipes/<notion page id>.webp, shipped with the
+// build (Notion's own file links expire after about an hour, so they can't be
+// hot-linked). A recipe is matched by the 32-hex page id at the end of its
+// Notion link; recipes without a file simply render without a picture.
+// The pictures are AI-generated illustrations, not photographs of the dish.
+const RECIPE_IMAGES = Object.fromEntries(
+  Object.entries(import.meta.glob("./assets/recipes/*.webp", { eager: true, query: "?url", import: "default" }))
+    .map(([path, url]) => [path.match(/([0-9a-f]{32})\.webp$/)?.[1], url])
+);
+const recipeImage = (link) => {
+  const id = (link || "").replace(/-/g, "").match(/([0-9a-f]{32})(?:[?#].*)?$/)?.[1];
+  return id ? RECIPE_IMAGES[id] : undefined;
+};
+
 function WellnessColumn({ dark, icon, title, sub, items, emptyNote, embedUrl, embedOpenUrl, embedLabel, embedTitle }) {
   const p = palette(dark);
   const list = useMemo(() => items || [], [items]);
@@ -686,21 +700,35 @@ function WellnessColumn({ dark, icon, title, sub, items, emptyNote, embedUrl, em
           )}
 
           <div style={{ display: "flex", flexDirection: "column", gap: 8, maxHeight: list.length > 6 ? 420 : "none", overflowY: list.length > 6 ? "auto" : "visible", paddingRight: list.length > 6 ? 4 : 0 }}>
-            {filtered.map((it, i) => (
-              <a key={i} href={it.link} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none", borderTop: i ? "1px solid " + p.borderSoft : "none", paddingTop: i ? 8 : 0 }}>
-                <div style={{ fontFamily: MONO, fontSize: 13.5, fontWeight: 700, color: p.fg }}>{it.name}</div>
-                {it.detail && <div style={{ fontFamily: SANS, fontSize: 12.5, color: p.muted, lineHeight: 1.5, marginTop: 2 }}>{it.detail}</div>}
-                {it.tags && it.tags.length > 0 && (
-                  <div style={{ marginTop: 6 }}>
-                    {it.tags.slice(0, 4).map((t) => (
-                      <Tag key={t} dark={dark}>{t}</Tag>
-                    ))}
+            {filtered.map((it, i) => {
+              const img = recipeImage(it.link);
+              return (
+                <a key={it.link || it.name} href={it.link} target="_blank" rel="noopener noreferrer" style={{ display: "flex", gap: 12, alignItems: "flex-start", textDecoration: "none", borderTop: i ? "1px solid " + p.borderSoft : "none", paddingTop: i ? 8 : 0 }}>
+                  {img && (
+                    <img src={img} alt={`AI-generated illustration of ${it.name}`} title="AI-generated illustration" loading="lazy" decoding="async" width={88} height={66}
+                      style={{ flex: "0 0 88px", width: 88, height: 66, objectFit: "cover", borderRadius: 6, border: "1px solid " + p.borderSoft, marginTop: 2 }} />
+                  )}
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div style={{ fontFamily: MONO, fontSize: 13.5, fontWeight: 700, color: p.fg }}>{it.name}</div>
+                    {it.detail && <div style={{ fontFamily: SANS, fontSize: 12.5, color: p.muted, lineHeight: 1.5, marginTop: 2 }}>{it.detail}</div>}
+                    {it.tags && it.tags.length > 0 && (
+                      <div style={{ marginTop: 6 }}>
+                        {it.tags.slice(0, 4).map((t) => (
+                          <Tag key={t} dark={dark}>{t}</Tag>
+                        ))}
+                      </div>
+                    )}
                   </div>
-                )}
-              </a>
-            ))}
+                </a>
+              );
+            })}
             {filtered.length === 0 && <div style={{ fontFamily: SANS, fontSize: 13, color: p.faint, textAlign: "center", padding: 8 }}>no matches</div>}
           </div>
+          {list.some((it) => recipeImage(it.link)) && (
+            <div style={{ fontFamily: SANS, fontSize: 11, color: p.faint, textAlign: "center", marginTop: 8 }}>
+              Pictures are AI-generated illustrations, not photos of the cooked dish.
+            </div>
+          )}
         </>
       )}
     </TiltCard>

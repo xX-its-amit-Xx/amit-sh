@@ -12,8 +12,17 @@
     "maxPosts": 6
   },
   "notion": {
+    "_comment": "Publishing rules are at the top of scripts/fetch-notion.mjs. Only mealsDbId is read; nothing is found by keyword.",
     "mealsDbEnv": "NOTION_MEALS_DB",
-    "workoutsDbEnv": "NOTION_WORKOUTS_DB",
+    "mealsDbId": "359b647699e880c8903fdde6f016445b",
+    "mealFacets": [
+      "Category",
+      "Cuisine Tags",
+      "Flavor Profile",
+      "Key Micronutrients"
+    ],
+    "mealsHide": [],
+    "publishWorkout": false,
     "workoutPageId": "382b647699e881b0b236d759e85573ff",
     "workoutTitle": "Periodized Plan 3",
     "workoutUrl": "https://picayune-replace-c1a.notion.site/Periodized-Plan-3-382b647699e881b0b236d759e85573ff"

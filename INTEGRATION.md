@@ -76,56 +76,62 @@ Until a post exists, the Blog page shows a tasteful "follow on Substack" card.
 
 ---
 
-## 3. Notion → Wellness (meal plans + workouts) — ⚙️ step by step
+## 3. Notion → Wellness (recipes and their pictures) — ⚙️ step by step
 
-The fetcher (`scripts/fetch-notion.mjs`) is ready. It reads two Notion databases
-and renders them as lists on the Wellness page. Do this once:
+The fetcher (`scripts/fetch-notion.mjs`) reads **one** Notion database, the recipe
+database named in `integrations.config.json` → `notion.mealsDbId`, and renders it
+as the recipe list on the Wellness page. Until a token is set, the build uses the
+recipe list and pictures committed in this repository.
+
+### What gets published (and what never does)
+The Notion workspace is private and this site is public, so the fetcher is strict.
+The full rules are at the top of `scripts/fetch-notion.mjs`; in short:
+- **Name and macro line.** A recipe already in `src/generated/wellness.json` keeps
+  the text committed there. A new recipe is shown with an automatically cleaned
+  name (batch counts like "(×3)" and trailing notes like "— NO PEAS" removed) and a
+  detail line rebuilt from the macro numbers only. To change the wording of any
+  recipe, edit its row in `wellness.json` and push.
+- **Never published:** ingredients, recipe steps, notes, rating, prep slot, or any
+  column not listed in `notion.mealFacets`.
+- **Pictures.** Only an image whose caption starts with "AI-generated" is taken
+  from a recipe page; it is downloaded during the build, shrunk to 480 px and
+  bundled (Notion's own file links expire after about an hour). A picture already
+  in `src/assets/recipes/<page id>.webp` wins.
+- **Hiding a recipe.** Add its page id to `notion.mealsHide`.
+- **Workout page.** Not fetched unless `notion.publishWorkout` is set to `true`.
 
 ### Step 1 — Create a Notion integration
 1. Go to <https://www.notion.so/my-integrations> → **New integration**.
 2. Name it `amit-sh site`, pick your workspace, **Internal** integration.
-3. Under **Capabilities**, "Read content" is enough. Save.
+3. Under **Capabilities**, tick "Read content" only. Save.
 4. Copy the **Internal Integration Secret** (starts with `ntn_` or `secret_`).
+   Treat it like a password: it goes into Vercel in Step 3 and nowhere else.
 
-### Step 2 — Share your databases with the integration
-For **each** database (meal plans, workouts):
-1. Open the database as a full page in Notion.
-2. Top-right **⋯** menu → **Connections** (or "Add connections") → select
-   `amit-sh site`. **This is the step people miss — without it the API sees nothing.**
+### Step 2 — Share the recipe database, and only that, with the integration
+Open the 🍽️ Meal Plan & Recipe Database as a full page → top-right **⋯** →
+**Connections** → select `amit-sh site`. Without this the API sees nothing.
+Do not connect any other page: the integration can read whatever it is connected to.
 
-### Step 3 — Get each database ID
-Open each database and copy the **32-character ID** from the URL:
-```
-https://www.notion.so/yourworkspace/<THIS_32_CHAR_ID>?v=...
-```
-(It's the block right before the `?v=`.)
+### Step 3 — Add the secret to Vercel
+Vercel → project `amit-sh` → **Settings → Environment Variables** → add
+`NOTION_TOKEN` with the secret from Step 1, for Production (and Preview if you
+want preview builds to fetch too).
 
-### Step 4 — Add secrets to the repo
-GitHub → your `amit-sh` repo → **Settings → Secrets and variables → Actions →
-New repository secret**. Add three:
-| Secret name | Value |
-|---|---|
-| `NOTION_TOKEN` | the integration secret from Step 1 |
-| `NOTION_MEALS_DB` | the meal-plan database ID |
-| `NOTION_WORKOUTS_DB` | the workout database ID |
+### Step 4 — Turn on the daily rebuild
+The site only changes when it is rebuilt.
+1. Vercel → project → **Settings → Git → Deploy Hooks** → create a hook named
+   `daily` for branch `main`; copy its URL.
+2. Add two more environment variables: `DEPLOY_HOOK_URL` (that URL) and
+   `CRON_SECRET` (any long random string; it stops strangers from triggering
+   rebuilds).
+`vercel.json` already calls `/api/rebuild` every day at 12:00 UTC.
 
-### Step 5 — Column conventions
-The fetcher maps columns by name. In each database use:
-- a **Title** column (any name — it's auto-detected) → the item name
-- a text column named **`Detail`** (or `Notes` / `Description`) → the description
-- a **Multi-select** column named **`Tags`** → shown as tags (optional)
-
-Extra columns are ignored, so your databases can hold whatever else you like.
-
-### Step 6 — Trigger a build
-Push anything, or Vercel → **Deployments → Redeploy**, or just wait for
-the daily run. The Wellness page fills in automatically. Done — no code.
-
-> **Just want a quick link instead?** Publish the Notion page and embed it in an
-> `<iframe>` (like the Careers-page Google Doc). Faster, but less "in your style"
-> than the rendered lists.
-
----
+### Step 5 — Trigger a build and read its log
+Vercel → **Deployments → Redeploy**. In the build log look for
+`[build-data] notion: N recipes (M new, shown with auto-cleaned text)` and
+`[build-data] recipe images: …`. If it says `notion 404` or `notion 401`, the
+database is not connected (Step 2) or the token is wrong (Step 3); the site keeps
+its last good list either way.
 
 ## 4. Obsidian → knowledge graph — ⚙️ when your vault is ready
 

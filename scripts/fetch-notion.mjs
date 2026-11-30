@@ -40,8 +40,10 @@ function plain(prop) {
   return "";
 }
 
-// 32-hex Notion page id from a page id or a page link.
-export const pageId = (s) => (String(s || "").replace(/-/g, "").match(/[0-9a-f]{32}/g) || []).pop() || null;
+// 32-hex Notion page id from a page id or a page link: the LAST 32 hex characters.
+// Anchored at the end on purpose: in ".../Peanut-Sauce-359b..." the letters "ce"
+// are hex too, and an unanchored match would start early and return the wrong id.
+export const pageId = (s) => String(s || "").replace(/-/g, "").match(/([0-9a-f]{32})(?:[?#].*)?$/)?.[1] || null;
 
 // One request with a polite retry when Notion says "slow down" (HTTP 429).
 async function notion(url, token, init = {}) {

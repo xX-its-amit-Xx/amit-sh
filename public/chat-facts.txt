@@ -12,3 +12,7 @@
 - Life: lifts (progressive overload, tracked obsessively), cooks Konkani food (sol kadhi, dal), board games, tennis, puzzles. Loves knowledge graphs, hence this whole website.
 - Goals: PhD in computational biology / knowledge graphs, eventually professor-with-a-startup energy.
 - Contact: the site's Contact page, LinkedIn /in/itsamit, email ashenoycompany@gmail.com.
+- OpenADMET PXR Challenge: placed in Tier 1 (a top-5 finish); best structure-track rank was 2 of about 50 teams at 0.564 LDDT-PLI. Code: github.com/xX-its-amit-Xx/OpenADMET-pxr-structure.
+- KnowledgeIsPower (Open Scientific Intelligence Hackathon): team project testing graph priors for single-cell proteomics imputation with preregistered benchmarks; a refined co-regulation prior lowered RMSE 2.4-5.4% on complex-member proteins on one untouched holdout and fell below the 1% bar on a second. Code: github.com/xX-its-amit-Xx/KnowledgeIsPower.
+- Project Delphi (delphibio.org) placed 2nd overall and 1st in both the Nebius and alphaXiv tracks at Science Claw Hack @ MIT; it records 1,763 claims from 45 works, 91 theorems (73 checked in Lean), and 174 claims tested against data.
+- Amit's team received a $20,000 AI for Science grant from MIT.

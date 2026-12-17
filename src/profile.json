@@ -1,0 +1,205 @@
+{
+  "_about": "The one source for the GitHub profile README and the site's experience and projects overview. Edit here, run `node scripts/build-readme.mjs`, copy profile/README.md to the profile repository. Facts come from primary records only; no placings unless the organiser's own page states them; private work is named, never linked.",
+  "updated": "2026-12-17",
+  "name": "Amit Shenoy",
+  "mission": "Solve as many puzzles as possible.",
+  "intro": "Computational biologist working between bench biology, structural biophysics, and machine learning. B.S. in Bioengineering, Northeastern (Dec 2025); now in a thesis-track M.S. in Bioengineering there (expected December 2027).",
+  "location": "Boston, MA",
+  "email": "ashenoycompany@gmail.com",
+  "linkedin": "https://linkedin.com/in/itsamit",
+  "github": "https://github.com/xX-its-amit-Xx",
+  "site": "https://amit-sh.vercel.app",
+
+  "experience": [
+    {
+      "id": "broad",
+      "org": "Broad Institute of MIT and Harvard, Iqbal Lab",
+      "short": "Broad Institute (Iqbal Lab)",
+      "title": "Computational Research Intern, Agentic AI for Rare-Disease Target Identification",
+      "time": "Jun 2026 – Present",
+      "what": "AI agents for rare-disease target identification, and checks on whether their claims hold up.",
+      "note": "Small team, big graph. Teaching agents to do science, then grading their homework.",
+      "bullets": [
+        "Build AI agents that gather biological evidence to propose and justify rare-disease drug targets.",
+        "Build validation loops and benchmarks, so an agent's claims are checked before a person reads them."
+      ],
+      "tags": ["Agentic AI", "Rare Disease", "Evaluation"],
+      "examples": [
+        { "name": "g2p-rag", "url": "https://github.com/xX-its-amit-Xx/g2p-rag", "what": "my own side project: cited question answering over the Broad's public Genomics to Proteins portal" },
+        { "name": "BE3D pull requests", "url": "https://github.com/broadinstitute/BE3D/pulls?q=is%3Apr+author%3AxX-its-amit-Xx", "what": "proposed fixes and features for a Broad open-source tool (open, not yet merged)" }
+      ]
+    },
+    {
+      "id": "gyori",
+      "org": "Gyori Lab (INDRA), Northeastern University",
+      "short": "Gyori Lab, Northeastern",
+      "title": "Graduate Research Assistant, knowledge graphs for drug repurposing",
+      "time": "Sep 2026 – Present",
+      "what": "Thesis: which kind of knowledge-graph evidence helps find new uses for existing drugs.",
+      "note": "Arrows that say how, versus lines that only say 'these two are related'.",
+      "bullets": [
+        "M.S. thesis benchmarking mechanism-level knowledge graphs against general ones for drug repurposing.",
+        "Design the evaluation so that the comparison cannot be won by leaked answers."
+      ],
+      "tags": ["Knowledge Graphs", "Drug Repurposing", "Benchmarks"],
+      "examples": [
+        { "name": "cell-kg", "url": "https://github.com/xX-its-amit-Xx/cell-kg", "what": "my own side project: a multi-omics knowledge graph with traceable link prediction" }
+      ]
+    },
+    {
+      "id": "ucb",
+      "org": "UCB Biosciences, Cambridge, MA",
+      "short": "UCB Biosciences",
+      "title": "Computational Data Science Co-op, Targeted Protein Degradation",
+      "time": "Jan 2025 – Dec 2025",
+      "what": "Multimodal drug-discovery data, artifact detection, compound prioritization.",
+      "note": "The one where I build models to tell proteins they're fired.",
+      "bullets": [
+        "Built pipelines unifying structures, assay readouts and metadata into model-ready tables.",
+        "Used UMAP and SHAP to find assay and batch artifacts and turn them into quality flags.",
+        "Built machine-learning models that cut degrader screening to under 1% high-confidence compounds."
+      ],
+      "tags": ["Cheminformatics", "ML", "SHAP", "UMAP"],
+      "examples": []
+    },
+    {
+      "id": "combine",
+      "org": "COMBINE Lab (Dr. Mona Minkara), Northeastern University",
+      "short": "COMBINE Lab, Northeastern",
+      "title": "Undergraduate Researcher, Computational Biophysics",
+      "time": "May 2023 – Dec 2025",
+      "what": "Reproducible cluster pipelines for molecular docking and dynamics.",
+      "note": "Where I dock molecules and occasionally dock my ego at the door.",
+      "bullets": [
+        "Built reproducible cluster pipelines running thousand-job docking and molecular-dynamics workloads.",
+        "Automated failure detection and resubmission, cutting manual work by more than 80%.",
+        "Contributing to two manuscripts in preparation."
+      ],
+      "tags": ["Biophysics", "Docking", "Molecular Dynamics"],
+      "examples": []
+    },
+    {
+      "id": "arbor",
+      "org": "Arbor Biotechnologies, Cambridge, MA",
+      "short": "Arbor Biotechnologies",
+      "title": "Gene Therapy Co-op",
+      "time": "Jan 2024 – Jun 2024",
+      "what": "Designed experiments for AAV (adeno-associated virus) production; productivity up more than 250%.",
+      "note": "Where I learned that sometimes the breakthrough is just better lysis conditions.",
+      "bullets": [
+        "Designed experiments and statistical analyses for AAV (adeno-associated virus) production that raised productivity by more than 250%."
+      ],
+      "tags": ["AAV", "Bench", "DOE"],
+      "examples": []
+    }
+  ],
+
+  "sections": [
+    {
+      "id": "evals",
+      "icon": "📏",
+      "title": "Evals",
+      "intro": "Does a score mean what it claims? Small, runnable checks that find where a benchmark number stops telling the truth.",
+      "public": [
+        { "name": "abstention-eval-check", "url": "https://github.com/xX-its-amit-Xx/abstention-eval-check", "what": "a system allowed to say \"I don't know\" can report almost any accuracy it likes. Which number should you ask for instead?" },
+        { "name": "conformal-coverage-check", "url": "https://github.com/xX-its-amit-Xx/conformal-coverage-check", "what": "a 90% prediction interval falls to 79% coverage on unfamiliar chemistry, on all 10 seeds. Fixing it makes the intervals 50% wider." },
+        { "name": "solubility-split-check", "url": "https://github.com/xX-its-amit-Xx/solubility-split-check", "what": "how much of a solubility model's test score survives on ring skeletons never seen in training." },
+        { "name": "mockcheck", "url": "https://github.com/xX-its-amit-Xx/mockcheck", "what": "a benchmark of microbe classifiers on public mock communities.", "extra": { "name": "live dashboard", "url": "https://mockcheck.pages.dev" } },
+        { "name": "be3d-vetting", "url": "https://github.com/xX-its-amit-Xx/be3d-vetting", "what": "an independent check of the Broad's BE3D base-editor screen tool on public screens." },
+        { "name": "bio-rag-eval", "url": "https://github.com/xX-its-amit-Xx/bio-rag-eval", "what": "catches failures generic checks miss, such as real sources cited for claims they do not support." },
+        { "name": "Name That LLM", "url": "https://name-that-llm.ashenoy000.workers.dev", "what": "an interactive page on telling language models apart." }
+      ],
+      "private": [
+        { "name": "Tango evals", "what": "testing whether a rare-disease research agent's answers hold up." },
+        { "name": "Gyori Lab thesis benchmark", "what": "a fair test of what kind of knowledge-graph evidence helps drug repurposing." }
+      ]
+    },
+    {
+      "id": "evols",
+      "icon": "🧬",
+      "title": "Evols",
+      "intro": "What evolution has already tested, read as data: coevolving residues, mutation effects, the range of forms life has built.",
+      "public": [
+        { "name": "ProteinLM-Bench", "url": "https://github.com/xX-its-amit-Xx/ProteinLM-Bench", "what": "benchmarking protein language models on what amino-acid substitutions do." },
+        { "name": "mfDCA_methods_reproduction", "url": "https://github.com/xX-its-amit-Xx/mfDCA_methods_reproduction", "what": "reproducing direct-coupling analysis, which finds residues that evolve together and so are likely in contact." },
+        { "name": "morpholib (merged pull request)", "url": "https://github.com/fractastical/morpholib/pull/332", "what": "contribution to an open toolkit on biological form: making a proof-completeness claim checkable." }
+      ],
+      "private": [
+        { "name": "Tango hypothesis-harness engineering", "what": "tooling that keeps an AI agent's biological hypotheses tied to evidence." },
+        { "name": "Darth Genome", "what": "AI-driven research on the non-coding genome, using evolution as evidence." },
+        { "name": "Possibility Atlas", "what": "an academic collaboration on machine learning from genomes to biological form." }
+      ]
+    },
+    {
+      "id": "hackathons",
+      "icon": "⚡",
+      "title": "Hackathons and blind challenges",
+      "intro": "Short, hard deadlines, and in the blind challenges an answer nobody has seen.",
+      "public": [
+        { "name": "re:Agent", "url": "https://github.com/xX-its-amit-Xx/re-Agent_AI_Scientist_Structural_Biology", "what": "an agent scaffold that designs a machine-learning pipeline from a challenge brief and shows its reasoning." },
+        { "name": "Delphi (ScienceClaw Hack @ MIT)", "url": "https://delphibio.org", "what": "claims from the biology literature, traced to sources and tested.", "extra": { "name": "code", "url": "https://github.com/xX-its-amit-Xx/delphi" } },
+        { "name": "OpenADMET PXR, structure track", "url": "https://github.com/xX-its-amit-Xx/OpenADMET-pxr-structure", "what": "blind prediction of how ligands sit in the pregnane X receptor, a drug-clearance sensor." },
+        { "name": "OpenADMET PXR, activity track", "url": "https://github.com/xX-its-amit-Xx/OpenADMET-pxr-challenge", "what": "solo entry predicting how strongly compounds activate the same receptor." },
+        { "name": "OpenADMET CYP structure", "url": "https://github.com/xX-its-amit-Xx/openadmet-cyp-structure", "what": "blind pose prediction for a drug-metabolising enzyme, negative results included.", "extra": { "name": "molab notebook", "url": "https://github.com/xX-its-amit-Xx/cyp-quantum-fingerprints" } },
+        { "name": "KnowledgeIsPower", "url": "https://github.com/xX-its-amit-Xx/KnowledgeIsPower", "what": "does knowing which proteins form complexes help fill gaps in single-cell proteomics? Tests preregistered, failures kept." },
+        { "name": "Baylor structural-variant hackathon", "url": "https://doi.org/10.37044/osf.io/z6pmg_v1", "what": "co-author on the hackathon preprint." }
+      ],
+      "private": [
+        { "name": "AI in Education (Sundai, Dec 2026)", "what": "built Zaha, an education tool, with a team. No public code yet." }
+      ],
+      "privateLabel": "Also"
+    },
+    {
+      "id": "oss",
+      "icon": "🌱",
+      "title": "Open-source science",
+      "intro": "Sending changes back to the tools other people use. Status as of 17 Dec 2026.",
+      "public": [
+        { "name": "DeepChem pull request", "url": "https://github.com/deepchem/deepchem/pull/5054", "what": "a benchmark utility for small datasets (open, not yet merged)." },
+        { "name": "DeepChem-AI", "url": "https://github.com/xX-its-amit-Xx/DeepChem-AI", "what": "my DeepChem fork that tries out accepting AI-written contributions after model review." },
+        { "name": "BE3D pull requests", "url": "https://github.com/broadinstitute/BE3D/pulls?q=is%3Apr+author%3AxX-its-amit-Xx", "what": "fixes and features for base-editor screen analysis (open)." },
+        { "name": "bilayers pull requests", "url": "https://github.com/bilayer-containers/bilayers/pulls?q=is%3Apr+author%3AxX-its-amit-Xx", "what": "portability fixes and docs for a bioimage tool framework." },
+        { "name": "Biology Atlas", "url": "https://biology-atlas-ddm.pages.dev", "what": "a free atlas of the layers of biology and how each is measured." }
+      ],
+      "private": []
+    },
+    {
+      "id": "omics",
+      "icon": "💊",
+      "title": "Drug discovery and omics tools",
+      "intro": "Pipelines and quality control.",
+      "public": [
+        { "name": "BayesBio", "url": "https://github.com/xX-its-amit-Xx/BayesBio", "what": "Bayesian parameter inference from noisy experimental data." },
+        { "name": "scRNA-flow", "url": "https://github.com/xX-its-amit-Xx/scRNA-flow", "what": "single-cell RNA sequencing pipeline." },
+        { "name": "ATAC-QC", "url": "https://github.com/xX-its-amit-Xx/ATAC-QC", "what": "quality control for chromatin-accessibility sequencing." },
+        { "name": "OmicsQC", "url": "https://github.com/xX-its-amit-Xx/OmicsQC", "what": "quality control for sequencing data." }
+      ],
+      "private": []
+    },
+    {
+      "id": "outside",
+      "icon": "🎮",
+      "title": "Outside the lab",
+      "intro": "Games and small-business websites.",
+      "public": [
+        { "name": "OrbitSwap", "url": "https://just-another-studios.itch.io/orbitswap-demo", "what": "a gravity-puzzle game by Just Another Studios; play the demo in your browser." },
+        { "name": "Route 9 Web Co", "url": "https://route-9-web-co.vercel.app", "what": "websites for local businesses." }
+      ],
+      "private": []
+    }
+  ],
+
+  "interests": [
+    "My emerging research thesis: **knowledge graphs are the right substrate for integrating multi-omics**. Clinical, molecular, phenomic, metabolomic, pathway, and simulation data each carry the experimental context that produced them. AI agents traversing those graphs can surface connections that no single human can hold in their head, which matters most in domains like immunology, where heterogeneity, tissue context, and patient variability make the problem combinatorial.",
+    "If you're working on anything in that direction, I'd love to hear from you."
+  ],
+  "presentations": ["AAAS Annual Meeting 2025", "MBN Biophysics Conference 2024", "RISE Research Expo, Northeastern (2024, 2025)", "Source Fair, Northeastern"],
+  "stack": "**Python** (pandas, numpy, scipy, scikit-learn, Scanpy, AnnData, PyTorch) • **R** • **SQL** • **Bash/SLURM** • **C++** • **Kotlin** • Docker • Conda • Jupyter • Cursor • Claude Code • Schrödinger Maestro/Glide/Prime • RDKit • Benchling",
+  "quote": "The interesting questions in biology live in the gaps between disciplines.",
+
+  "repoDescriptions": {
+    "re-Agent_AI_Scientist_Structural_Biology": "re:Agent hackathon project: an agent scaffold that designs machine-learning pipelines.",
+    "functionfollowsform": "BroadBox sandbox and evaluation harness for AI-scientist agents.",
+    "KnowledgeIsPower": "Open Scientific Intelligence hackathon project: graph priors for single-cell proteomics imputation."
+  }
+}

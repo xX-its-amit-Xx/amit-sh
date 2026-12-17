@@ -1,12 +1,20 @@
 // Pull repos from GitHub at build time.
 //   featured = repos you OWN and have STARRED (star your own repo to feature it) → rotating carousel
 //   all      = all your public source repos, newest first → full list further down
+import { readFileSync } from "node:fs";
 import { fetchJson, log } from "./lib.mjs";
+
+// Descriptions written in src/profile.json replace a repository's own GitHub text
+// (used where that text states a placing no organiser page backs).
+const OVERRIDES = Object.fromEntries(
+  Object.entries(JSON.parse(readFileSync(new URL("../src/profile.json", import.meta.url), "utf8")).repoDescriptions || {})
+    .map(([k, v]) => [k.toLowerCase(), v])
+);
 
 function slimRepo(r) {
   return {
     name: r.name,
-    description: r.description || "",
+    description: OVERRIDES[r.name.toLowerCase()] || r.description || "",
     url: r.html_url,
     homepage: r.homepage || null,
     stars: r.stargazers_count,

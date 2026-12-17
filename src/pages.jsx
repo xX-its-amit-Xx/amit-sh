@@ -1,6 +1,6 @@
 import { useEffect, useState, useMemo, lazy, Suspense } from "react";
 import {
-  PROFILE, WORK, COMMUNITY, PROJECTS, SKILLS_SHORT, SKILLS_FULL,
+  PROFILE, WORK, PORTFOLIO, COMMUNITY, PROJECTS, SKILLS_SHORT, SKILLS_FULL,
   WRITING, PROJECT_CATEGORIES, PROJECT_TYPES, classifyRepo, GALLERY, GAMEDEV,
 } from "./data.js";
 import { useApp } from "./store.jsx";
@@ -204,17 +204,48 @@ export function AboutPage({ dark }) {
           </div>
         </div>
       </div>
+      <Portfolio dark={dark} />
     </Section>
   );
 }
 const aboutP = (p) => ({ fontFamily: SANS, fontSize: 15, color: p.soft, lineHeight: 1.8, margin: "0 0 14px" });
+
+// The same sections as the GitHub profile README (both read src/profile.json).
+function Portfolio({ dark }) {
+  const p = palette(dark);
+  const a = { color: "#C49060", fontWeight: 700 };
+  return (
+    <div style={{ marginTop: 36 }}>
+      <TerminalBlock dark={dark} prompt="amit@about ~ $">ls what-i-work-on/</TerminalBlock>
+      {PORTFOLIO.map((s) => (
+        <TiltCard key={s.id} dark={dark} max={2}>
+          <h3 style={{ fontFamily: MONO, fontSize: 16, fontWeight: 700, color: p.fg, margin: "0 0 6px" }}>{s.icon} {s.title}</h3>
+          <p style={aboutP(p)}>{s.intro}</p>
+          <ul style={{ margin: "0 0 10px", paddingLeft: 18 }}>
+            {s.public.map((x) => (
+              <li key={x.url} style={{ fontFamily: SANS, fontSize: 14, color: p.soft, lineHeight: 1.7, marginBottom: 4 }}>
+                <a href={x.url} target="_blank" rel="noreferrer" style={a}>{x.name}</a>: {x.what}
+                {x.extra && <> Also: <a href={x.extra.url} target="_blank" rel="noreferrer" style={a}>{x.extra.name}</a>.</>}
+              </li>
+            ))}
+          </ul>
+          {s.private.length > 0 && (
+            <p style={{ fontFamily: SANS, fontSize: 13, color: p.muted, lineHeight: 1.7, margin: 0 }}>
+              <strong>{s.privateLabel || "Private work in progress"}:</strong> {s.private.map((x) => x.name + " (" + x.what.replace(/\.$/, "") + ")").join("; ")}.
+            </p>
+          )}
+        </TiltCard>
+      ))}
+    </div>
+  );
+}
 
 // ── Work ─────────────────────────────────────────────────────────────────────
 export function WorkPage({ dark }) {
   const p = palette(dark);
   return (
     <Section style={{ paddingTop: 96 }}>
-      <SectionHeader dark={dark} title="Work & Research" icon="molecule" sub="Bench platform development and computational hit triage. Two very different types of pipelines." />
+      <SectionHeader dark={dark} title="Work & Research" icon="molecule" sub="Agents and knowledge graphs, computational hit triage, biophysics and bench work." />
       <TerminalBlock dark={dark} prompt="amit@work ~ $">ls -la experience/</TerminalBlock>
       {WORK.map((j) => (
         <TiltCard key={j.id} dark={dark} max={5}>
@@ -229,6 +260,14 @@ export function WorkPage({ dark }) {
               <li key={bi} style={{ fontFamily: SANS, fontSize: 14, color: p.soft, lineHeight: 1.7, marginBottom: 4 }}>{b}</li>
             ))}
           </ul>
+          {j.examples.length > 0 && (
+            <p style={{ fontFamily: SANS, fontSize: 13, color: p.muted, margin: "0 0 10px" }}>
+              Related public work (not lab results):{" "}
+              {j.examples.map((x, i) => (
+                <span key={x.url}>{i > 0 && ", "}<a href={x.url} target="_blank" rel="noreferrer" style={{ color: "#C49060" }}>{x.name}</a></span>
+              ))}
+            </p>
+          )}
           <div style={{ display: "flex", flexWrap: "wrap" }}>
             {j.tags.map((t) => (
               <Tag key={t} dark={dark}>{t}</Tag>

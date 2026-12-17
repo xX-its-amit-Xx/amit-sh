@@ -1,4 +1,5 @@
 import generatedGraph from "./generated/graph.json";
+import profile from "./profile.json";
 
 // ============================================================================
 //  amit.sh — SINGLE SOURCE OF TRUTH
@@ -85,61 +86,9 @@ export const PERSONAS = {
 };
 
 // ── Work / Research ──────────────────────────────────────────────────────────
-export const WORK = [
-  {
-    // TODO(Amit): confirm title, start date and bullets — drafted from notes, not LinkedIn.
-    id: "broad",
-    title: "Research Intern — Agentic AI & Biomedical Knowledge Graphs",
-    org: "Broad Institute + Gyori Lab (Northeastern), Cambridge / Boston, MA",
-    time: "2026 – Present",
-    note: "Small team, big graph. Teaching agents to do science, then grading their homework.",
-    bullets: [
-      "Building agentic AI workflows that assemble and reason over biomedical knowledge graphs.",
-      "Designing evaluation benchmarks so agent performance on scientific tasks is measured, not vibed.",
-      "Working across heterogeneous biological data types toward models of how cells actually work.",
-    ],
-    tags: ["Agentic AI", "Knowledge Graphs", "Benchmarks", "LLMs"],
-  },
-  {
-    id: "ucb",
-    title: "Data Science Co-op — Targeted Protein Degradation",
-    org: "UCB Biosciences, Cambridge, MA",
-    time: "Jan 2025 – Present",
-    note: "The one where I build models to tell proteins they're fired.",
-    bullets: [
-      "Designed 100+ multimodal ML models (SP/CRC data) informing assay selection and OOD risk assessment.",
-      "Built modular pipelines enabling 3–5× faster A/B testing of molecular embeddings (GROVER, ESM-C).",
-      "Developed UMAP/SHAP visualizations and stakeholder-ready summaries for computational and experimental teams.",
-      "Delivered ML models filtering large HTS libraries to <1% high-confidence candidates.",
-    ],
-    tags: ["Cheminformatics", "ML", "SHAP", "UMAP", "Hit Triage"],
-  },
-  {
-    id: "combine",
-    title: "Undergraduate Researcher — Computational Biochemistry",
-    org: "COMBINE Lab (Prof. Minkara), Northeastern",
-    time: "May 2023 – Present",
-    note: "Where I dock molecules and occasionally dock my ego at the door.",
-    bullets: [
-      "Modeled MBL–glycan recognition mechanisms with docking + MM-GBSA.",
-      "Built version-controlled Python/BASH pipelines reducing manual effort by >80%.",
-      "Presented findings 15+ times at AAAS, MBN, BSCP. Contributing to two manuscripts.",
-    ],
-    tags: ["Biophysics", "Docking", "MM-GBSA"],
-  },
-  {
-    id: "arbor",
-    title: "AAV Gene Therapy Co-op — Upstream Optimization",
-    org: "Arbor Biotechnologies, Cambridge, MA",
-    time: "Jan 2024 – Jun 2024",
-    note: "Where I learned that sometimes the breakthrough is just better lysis conditions.",
-    bullets: [
-      "Led DOE-driven optimization yielding >50% increase in adherent AAV harvest.",
-      "Proposed and validated a suspension-based workflow achieving >250% productivity gain.",
-    ],
-    tags: ["AAV", "Bench Platform", "DOE"],
-  },
-];
+// Experience comes from src/profile.json, which also writes the GitHub README.
+export const WORK = profile.experience;
+export const PORTFOLIO = profile.sections;
 
 // ── Community / Leadership ────────────────────────────────────────────────────
 export const COMMUNITY = [
@@ -334,9 +283,9 @@ export const PROJECTS = [
   },
   {
     id: "openadmet-pxr",
-    title: "OpenADMET PXR Challenge — Tier 1",
+    title: "OpenADMET PXR Challenge",
     note: "PXR is the receptor that tells your liver to clear a drug faster. We predicted how ligands sit in it.",
-    desc: "Placed in Tier 1, a top-5 finish, in the OpenADMET PXR (pregnane X receptor) Challenge. Best structure-track rank was 2 of about 50 teams at 0.564 LDDT-PLI.",
+    desc: "Blind challenge on the pregnane X receptor (PXR): predicting which compounds activate it and how they sit in its pocket. Structure track score 0.564 LDDT-PLI (local distance difference test, protein-ligand interface).",
     tags: ["ADMET", "Cheminformatics", "Structure-Based", "ML"],
     category: "cheminformatics",
     type: "hackathon",
@@ -358,7 +307,7 @@ export const PROJECTS = [
     id: "delphi",
     title: "Delphi — Science Claw Hack @ MIT",
     note: "Asked an oracle about evolutionary biology, then made it show its work in Lean.",
-    desc: "Project Delphi placed 2nd overall and 1st in both the Nebius and alphaXiv tracks at Science Claw Hack @ MIT. Delphi records 1,763 claims from 45 works, 91 theorems (73 checked in Lean), and 174 claims tested against data.",
+    desc: "Built for Science Claw Hack @ MIT. Delphi records 1,763 claims from 45 works, 91 theorems (73 checked in Lean), and 174 claims tested against data.",
     tags: ["Evolutionary Biology", "Knowledge Graphs", "Lean", "Agents"],
     category: "bioinformatics",
     type: "hackathon",
@@ -373,8 +322,8 @@ export const PROJECTS = [
     tags: ["Web Dev", "Freelance", "Business"],
     category: "engineering",
     type: "side",
-    link: "https://route9web.com",
-    linkLabel: "→ route9web.com",
+    link: "https://route-9-web-co.vercel.app",
+    linkLabel: "→ route-9-web-co.vercel.app",
   },
   {
     id: "jas",
@@ -455,9 +404,9 @@ const GRAPH_DEFAULT = {
     { id: "route9", label: "Route9WebCo", cat: "project", page: "Projects", size: 1.3, blurb: "Side-gig web studio for local businesses." },
     { id: "studio", label: "Just Another Studios", cat: "project", page: "Arcade", size: 1.3, blurb: "Indie game-dev studio." },
     { id: "saliva", label: "Saliva Dx", cat: "project", page: "Projects", size: 1.4, blurb: "Point-of-care diagnostics + CV." },
-    { id: "openadmet-pxr", label: "OpenADMET PXR", cat: "project", page: "Projects", size: 1.3, blurb: "Tier 1 (top-5) finish in the PXR challenge." },
+    { id: "openadmet-pxr", label: "OpenADMET PXR", cat: "project", page: "Projects", size: 1.3, blurb: "Blind challenge on a drug-clearance receptor." },
     { id: "knowledge-is-power", label: "KnowledgeIsPower", cat: "project", page: "Projects", size: 1.3, blurb: "Hackathon: graph priors for single-cell proteomics imputation." },
-    { id: "delphi", label: "Delphi", cat: "project", page: "Projects", size: 1.3, blurb: "Placed 2nd overall at Science Claw Hack @ MIT." },
+    { id: "delphi", label: "Delphi", cat: "project", page: "Projects", size: 1.3, blurb: "Built at Science Claw Hack @ MIT." },
     { id: "mit-ai-science-grant", label: "MIT AI for Science grant", cat: "project", page: "Projects", size: 1.3, blurb: "$20,000 team award from MIT." },
 
     // skills

@@ -222,7 +222,7 @@ function Featured({ dark }) {
       <TerminalBlock dark={dark} prompt="amit@about ~ $">ls in-the-news/</TerminalBlock>
       {items.map((f) => (
         <TiltCard key={f.url} dark={dark} max={2}>
-          <div style={{ fontFamily: MONO, fontSize: 12, color: p.soft, marginBottom: 4 }}>{f.outlet} · {f.date}</div>
+          <div style={{ fontFamily: MONO, fontSize: 12, color: p.soft, marginBottom: 4 }}>{f.outlet}{f.date ? " · " + f.date : ""}</div>
           <h3 style={{ fontFamily: MONO, fontSize: 16, fontWeight: 700, color: p.fg, margin: "0 0 6px" }}>
             <a href={f.url} target="_blank" rel="noopener noreferrer" style={{ color: "#C49060" }}>{f.title}</a>
           </h3>

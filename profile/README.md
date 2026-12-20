@@ -87,6 +87,7 @@ Games and small-business websites.
 ## In the news
 
 - **[Bridging Biology and Technology: Computational Bioengineering Creating Results](https://bioe.northeastern.edu/news/bridging-biology-and-technology-computational-bioengineering-creating-results/)**, Northeastern University, Department of Bioengineering, October 30, 2026. A student profile of my path from a childhood interest in the brain to computational bioengineering: two co-ops (Arbor Biotechnologies and UCB), simulation research on lung lectins at the COMBINE Lab, and sustainability leadership on campus.
+- **[Northeastern installs solar panels on Snell Library's roof](https://huntnewsnu.com/77422/campus/snells-solar-panels-northeastern-takes-next-step-on-path-to-a-sustainable-campus/)**, The Huntington News, April 22, 2024. Campus news story on Snell Library's new rooftop solar panels. I'm quoted as a third-year bioengineering major and co-chair of the Student Sustainability Committee, on bringing Roxbury community feedback into Northeastern's climate justice plan and getting students outside the sustainability clubs involved.
 
 ---
 

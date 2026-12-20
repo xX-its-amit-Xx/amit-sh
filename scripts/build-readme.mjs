@@ -24,6 +24,7 @@ for (const s of p.sections) {
     out.push(`**${s.privateLabel || "Private work in progress"}:** ` + s.private.map((x) => `*${x.name}* (${x.what.replace(/\.$/, "")})`).join("; ") + ".", "");
   }
 }
+if (p.featured?.length) out.push("## In the news", "", ...p.featured.map((f) => `- **[${f.title}](${f.url})**, ${f.outlet}, ${f.date}. ${f.what}`), "");
 out.push("---", "", "## What I'm interested in", "", ...p.interests.flatMap((t) => [t, ""]));
 out.push("## Conference presentations", "", ...p.presentations.map((t) => `- ${t}`), "");
 out.push("## Tech stack", "", p.stack, "", "---", "", `*"${p.quote}"*`, "");

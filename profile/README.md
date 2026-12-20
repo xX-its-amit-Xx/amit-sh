@@ -84,6 +84,10 @@ Games and small-business websites.
 - **[OrbitSwap](https://just-another-studios.itch.io/orbitswap-demo)**: a gravity-puzzle game by Just Another Studios; play the demo in your browser.
 - **[Route 9 Web Co](https://route-9-web-co.vercel.app)**: websites for local businesses.
 
+## In the news
+
+- **[Bridging Biology and Technology: Computational Bioengineering Creating Results](https://bioe.northeastern.edu/news/bridging-biology-and-technology-computational-bioengineering-creating-results/)**, Northeastern University, Department of Bioengineering, October 30, 2026. A student profile of my path from a childhood interest in the brain to computational bioengineering: two co-ops (Arbor Biotechnologies and UCB), simulation research on lung lectins at the COMBINE Lab, and sustainability leadership on campus.
+
 ---
 
 ## What I'm interested in

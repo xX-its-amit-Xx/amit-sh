@@ -12,6 +12,7 @@ import { DockGame, BasePairGame } from "./games.jsx";
 import blogData from "./generated/blog.json";
 import githubData from "./generated/github.json";
 import wellnessData from "./generated/wellness.json";
+import profile from "./profile.json";
 
 const HEADSHOT = import.meta.env.BASE_URL + PROFILE.headshot;
 const RESUME = import.meta.env.BASE_URL + PROFILE.resumePdf;
@@ -204,11 +205,34 @@ export function AboutPage({ dark }) {
           </div>
         </div>
       </div>
+      <Featured dark={dark} />
       <Portfolio dark={dark} />
     </Section>
   );
 }
 const aboutP = (p) => ({ fontFamily: SANS, fontSize: 15, color: p.soft, lineHeight: 1.8, margin: "0 0 14px" });
+
+// Featured / in-the-news items (src/profile.json "featured"; also in the GitHub README).
+function Featured({ dark }) {
+  const p = palette(dark);
+  const items = profile.featured || [];
+  if (!items.length) return null;
+  return (
+    <div style={{ marginTop: 36 }}>
+      <TerminalBlock dark={dark} prompt="amit@about ~ $">ls in-the-news/</TerminalBlock>
+      {items.map((f) => (
+        <TiltCard key={f.url} dark={dark} max={2}>
+          <div style={{ fontFamily: MONO, fontSize: 12, color: p.soft, marginBottom: 4 }}>{f.outlet} · {f.date}</div>
+          <h3 style={{ fontFamily: MONO, fontSize: 16, fontWeight: 700, color: p.fg, margin: "0 0 6px" }}>
+            <a href={f.url} target="_blank" rel="noopener noreferrer" style={{ color: "#C49060" }}>{f.title}</a>
+          </h3>
+          <p style={aboutP(p)}>{f.what}</p>
+          {f.quote && <p style={{ ...aboutP(p), fontStyle: "italic" }}>“{f.quote}” ({f.quoteNote})</p>}
+        </TiltCard>
+      ))}
+    </div>
+  );
+}
 
 // The same sections as the GitHub profile README (both read src/profile.json).
 function Portfolio({ dark }) {

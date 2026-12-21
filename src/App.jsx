@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { Splash, Tour } from "./splash.jsx";
+import { LearnPage } from "./learn.jsx";
 import { CONSOLE_GREETING } from "./data.js";
 import { AppProvider, useApp } from "./store.jsx";
 import { palette, MONO } from "./theme.js";
@@ -14,6 +16,7 @@ import {
 
 const PAGE_COMPONENTS = {
   Home: HomePage,
+  Learn: LearnPage,
   About: AboutPage,
   Work: WorkPage,
   Community: CommunityPage,
@@ -108,6 +111,9 @@ function Shell() {
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [trophiesOpen, setTrophiesOpen] = useState(false);
   const [personaOpen, setPersonaOpen] = useState(false);
+  const [splash, setSplash] = useState(() => { try { return !sessionStorage.getItem("splashSeen"); } catch { return false; } });
+  const [tour, setTour] = useState(false);
+  const closeSplash = () => { try { sessionStorage.setItem("splashSeen", "1"); } catch {} setSplash(false); };
 
   const setPage = useCallback(
     (pg) => {
@@ -123,11 +129,11 @@ function Shell() {
 
   // First visit → offer persona picker once.
   useEffect(() => {
-    if (persona === null) {
+    if (persona === null && !splash && !tour) {
       const t = setTimeout(() => setPersonaOpen(true), 1200);
       return () => clearTimeout(t);
     }
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [splash]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Hidden console greeting → sourcerer achievement.
   useEffect(() => {
@@ -190,6 +196,8 @@ function Shell() {
       />
       <AchievementsPanel open={trophiesOpen} onClose={() => setTrophiesOpen(false)} />
       <PersonaPicker open={personaOpen} onClose={() => setPersonaOpen(false)} />
+      {splash && <Splash onEnter={closeSplash} onTour={() => { closeSplash(); setTour(true); }} />}
+      {tour && <Tour setPage={setPage} onDone={() => setTour(false)} />}
       <AchievementToasts />
       <ChatWidget />
     </div>

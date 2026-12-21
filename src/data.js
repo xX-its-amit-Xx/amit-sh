@@ -31,6 +31,7 @@ export const PROFILE = {
 // Nav order + icons. `persona` weights control persona-aware sorting (see PERSONAS).
 export const PAGES = [
   { id: "Home", icon: "\u{1F3E0}" },
+  { id: "Learn", icon: "\u{1F9EC}" },
   { id: "About", icon: "\u{1F464}" },
   { id: "Work", icon: "\u{1F52C}" },
   { id: "Community", icon: "\u{1F331}" },

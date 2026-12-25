@@ -4,10 +4,10 @@ import json, re, glob, os, sys
 SRC = r"C:\Temp\personal-website\cards"
 sets = [f for f in glob.glob(os.path.join(SRC, "*.json"))]
 cards = {}
-for f in sorted(sets):
+for f in sorted(sets, key=lambda x: os.path.basename(x) == "upgrades.json"):
     for c in json.load(open(f, encoding="utf8")):
         o = cards.get(c["id"])
-        if o is None or len(c.get("sources", [])) > len(o.get("sources", [])):
+        if os.path.basename(f) == "upgrades.json" or o is None or len(c.get("sources", [])) > len(o.get("sources", [])):
             cards[c["id"]] = c
 R = re.compile(r"\{\{([a-z0-9-]+)(?:\|[^}]*)?\}\}")
 def walk(o):
@@ -29,7 +29,7 @@ print(f"cards={len(cards)} unresolved_terms={len(missing)} dead_ends={len(dead)}
 print("unresolved:", sorted(missing)); print("dead:", dead); print("unreachable:", orph)
 # drop unresolved links to plain text so the site never shows a broken term
 def fix(o):
-    if isinstance(o, str): return re.sub(r"\{\{([a-z0-9-]+)(?:\|([^}]*))?\}\}", lambda m: m.group(0) if m.group(1) in cards else (m.group(2) or m.group(1).replace("-", " ")), o)
+    if isinstance(o, str): o = o.replace("**", ""); return re.sub(r"\{\{([a-z0-9-]+)(?:\|([^}]*))?\}\}", lambda m: m.group(0) if m.group(1) in cards else (m.group(2) or m.group(1).replace("-", " ")), o)
     if isinstance(o, list): return [fix(v) for v in o]
     if isinstance(o, dict): return {k: (v if k == "sources" else fix(v)) for k, v in o.items()}
     return o

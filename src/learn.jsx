@@ -59,7 +59,7 @@ export function CardPanel({ id, dark, trail = [], onClose }) {
   const [deep, setDeep] = useState(false);
   if (!c) return null;
   const t = [...trail, id];
-  const extra = [["molecular", "Down to the molecules"], ["why_not_else", "Why this and not the alternatives"], ["also_seen_in", "Same idea, somewhere else"]].filter(([k]) => c[k]);
+  const extra = [["known", "What is known"], ["unknown", "What is not"], ["best_experiment", "Best experiment today"], ["molecular", "Down to the molecules"], ["why_not_else", "Why this and not the alternatives"], ["also_seen_in", "Same idea, somewhere else"]].filter(([k]) => c[k]);
   return (
     <div style={{ margin: "4px 0 14px", padding: "12px 14px", borderLeft: "3px solid #C49060", background: p.card, borderRadius: "0 8px 8px 0" }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 8 }}>
@@ -104,6 +104,7 @@ export const PIPELINES = [
   { id: "evolution", icon: "🧬", title: "Evolution", blurb: "How we read the history of life from sequences, back to a minimal cell and the last universal common ancestor.", steps: ["pipeline-overview","pipe-collect","pipe-align","pipe-tree","pipe-date-root","pipe-test"] },
   { id: "evals", icon: "📏", title: "Evals", blurb: "How we find out whether a claim, a model or a designed organism is actually good, and what the metric cannot see.", steps: ["eval-pipeline","eval-step-1-claim","eval-step-2-measure","eval-step-3-split","eval-step-4-baseline","eval-step-5-run-uncertainty","eval-step-6-audit"] },
   { id: "drug", icon: "💊", title: "Drug discovery", blurb: "From a protein target to an approved medicine, with the attrition at each gate.", steps: ["pipe-1-target","pipe-2-hits","pipe-3-leads","pipe-4-candidate","pipe-5-trials","pipe-6-approval"] },
+  { id: "unread", icon: "🔭", title: "What we can't read yet", blurb: "How much of biology we still cannot read: each number is fetched from its primary source, with what was counted and when. Where a number could not be pinned, it says so.", steps: ["unread-overview","unread-unsampled-tree","unread-luca-genes","unread-syn3a-unknown","unread-noncoding-transcripts","unread-disordered-regions","unread-duf-domains","unread-uncharacterised-proteins","unread-vus","unread-interactome","unread-ptmome"] },
 ];
 
 export function LearnPage({ dark }) {

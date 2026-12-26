@@ -120,6 +120,7 @@ export function LearnPage({ dark }) {
   return (
     <Section dark={dark}>
       <SectionHeader dark={dark} title="Learn" sub="Evolution, evals and drug discovery. Every underlined term opens a card. Keep clicking: it goes down to the molecules." />
+      <p style={{ fontFamily: MONO, fontSize: 12.5, color: p.muted, margin: "0 0 12px" }}>The Evols and Evals blog is coming soon (see Blog).</p>
       <div style={{ display: "flex", gap: 8, flexWrap: "wrap", margin: "0 0 14px" }}>
         {PIPELINES.map((x) => (
           <button key={x.id} onClick={() => setPl(x.id)} style={{ fontFamily: MONO, fontSize: 13, padding: "8px 14px", cursor: "pointer", borderRadius: 8, border: "1px solid " + (pl === x.id ? "#C49060" : p.border), background: pl === x.id ? "rgba(196,144,96,0.15)" : p.card, color: p.fg }}>

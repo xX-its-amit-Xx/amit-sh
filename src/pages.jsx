@@ -949,6 +949,15 @@ export function BlogPage({ dark }) {
     <Section style={{ paddingTop: 96 }}>
       <SectionHeader dark={dark} title="Blog & Writing" icon="pen" sub="Thoughts on research, FOSS, sustainability, and the occasionally unreasonable behavior of gradient descent." />
 
+      {/* Coming soon: Evols and Evals */}
+      <div style={{ margin: "0 0 28px", padding: "16px 18px", border: "1px dashed #C49060", borderRadius: 10, background: "rgba(196,144,96,0.08)" }}>
+        <div style={{ fontFamily: MONO, fontSize: 12, fontWeight: 700, letterSpacing: 1, color: "#C49060", marginBottom: 6 }}>COMING SOON</div>
+        <h3 style={{ fontFamily: MONO, fontSize: 17, fontWeight: 700, color: p.fg, margin: "0 0 6px" }}>Evols and Evals</h3>
+        <p style={{ fontFamily: SANS, fontSize: 14.5, color: p.soft, lineHeight: 1.7, margin: 0 }}>
+          A blog about how living things change (evolution, "evols") and how we find out whether a claim or a model is actually good (evaluation, "evals"). Until the first post lands, the <strong>Learn</strong> page has cited cards on both.
+        </p>
+      </div>
+
       {/* Published writing (Woof Magazine, etc.) */}
       {WRITING.length > 0 && (
         <div style={{ marginBottom: 32 }}>
